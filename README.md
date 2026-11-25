@@ -7,7 +7,7 @@
   <p>개발 기간 : 2026.10.12 ~ 2026.10.13 (커밋 기록 기준, v0.1.0 ~ v0.3.1)</p>
 </div>
 
-## 📖 개요
+## 개요
 
 학과실의 키 대여·반납 기록과 방 예약을 종이 서류 대신 시스템에 남기는 것을 목표로 했습니다. 요구사항은 [`요구사항.md`](요구사항.md)에 있습니다.
 
@@ -24,7 +24,7 @@
 |---|---|---|
 | <img alt="홈" src="images/screen-home.png" /> | <img alt="방 화면" src="images/screen-room.png" /> | <img alt="예약 완료" src="images/screen-booked.png" /> |
 
-## ✨ 주요 기능
+## 주요 기능
 
 | 영역 | 내용 | 상태 |
 |---|---|---|
@@ -35,7 +35,7 @@
 | 숙박 앱형 예약 화면 | 방 카드, 방 화면(날짜·시작 시각·이용 시간·인원), 하단 예약 바, 노쇼 원칙 안내, 하단 고정 메뉴, 설문 연결 | 완료 (`v0.3.0`) |
 | 현황판·예약·키·노쇼·관리자 백엔드, 배포 | API 명세와 상태 설계 문서까지 작성 | 설문 결과를 반영해 진행 예정 |
 
-## 🎯 설문용 데모
+## 설문용 데모
 
 백엔드 없이 화면만으로 동작하는 체험판입니다. 데이터는 방문자 브라우저에만 저장합니다.
 
@@ -49,7 +49,7 @@ cd frontend && npm run dev:demo    # 로컬에서 보기
 cd frontend && npm run build:demo  # Vercel 배포용 빌드 (frontend/vercel.json)
 ```
 
-## 💻 Tech Stacks
+## Tech Stacks
 
 | 구분 | 기술 스택 |
 |---|---|
@@ -59,7 +59,7 @@ cd frontend && npm run build:demo  # Vercel 배포용 빌드 (frontend/vercel.js
 | **테스트** | ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white) ![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=flat&logo=docker&logoColor=white) ![Chrome](https://img.shields.io/badge/e2e_Headless_Chrome-4285F4?style=flat&logo=googlechrome&logoColor=white) |
 | **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel_(데모)-000000?style=flat&logo=vercel&logoColor=white) |
 
-## 🗂 디렉터리 구조
+## 디렉터리 구조
 
 ```
 backend/   Spring Boot API (com.mspace.{auth,user,room,reservation,key,policy,admin,global})
@@ -69,7 +69,7 @@ docs/      설계 문서
 scripts/   설문 구글폼 생성 스크립트
 ```
 
-## 🚀 실행 방법
+## 실행 방법
 
 필요한 것은 JDK 21, Node 24, Docker, Chrome(화면 점검용)입니다.
 
@@ -92,13 +92,13 @@ node e2e/run-all.mjs                         # BASE=http://localhost:5174처럼 
 
 - 백엔드 통합 테스트는 PostgreSQL 컨테이너에서 돕니다. `v0.2.0` CHANGELOG 기준 70건입니다.
 
-## 🌿 브랜치와 버전
+## 브랜치와 버전
 
 - Git Flow: `main`(릴리즈), `develop`(통합), `feature/*`, `fix/*`, `release/*`, `hotfix/*`. 규칙은 `CLAUDE.md` 12장입니다.
 - 커밋은 Conventional Commits, 버전은 SemVer 태그(`v0.1.0`)입니다.
 - 저장소: https://gitlab.com/nayoungjun0327/M-SPACE (기본 브랜치 `develop`, 릴리즈는 `main`의 태그)
 
-## 📋 문서
+## 문서
 
 - [요구사항](요구사항.md) : 기능 ID와 우선순위
 - [ERD](docs/ERD.md) · [예약 상태 설계](docs/예약-상태-설계.md) · [API 명세서](docs/API명세서.md)
