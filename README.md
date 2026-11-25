@@ -1,4 +1,5 @@
 <div align="center">
+  <img width="160" height="160" alt="M-SPACE 열쇠 캐릭터" src="images/m-space-logo.png" />
   <h1>M-SPACE 예약 시스템 (초기 프로토타입)</h1>
   <p><strong>IT융합대학 M-SPACE실(스터디룸)의 이용 현황 조회와 온라인 예약을 전산화하는 서비스의 첫 프로토타입입니다.</strong></p>
   <p>팀 결성 전에 혼자 만든 저장소이고, 이후 <a href="https://gitlab.com/ai-go-do">AI-go-do 팀</a>의 작업(오디)과 합쳐졌습니다.<br/>
@@ -14,6 +15,14 @@
 - 관리자: 키 지급·반납 처리, 예약 관리, 운영 정책 관리
 - 방은 5개이고 1회 최대 이용 시간은 2시간입니다(`V2__max_duration_2h.sql`).
 - 학생증·신분증 이미지는 수집하지 않습니다.
+
+## 화면
+
+설문용 데모를 로컬에서 띄워 캡처했습니다(가짜 데이터).
+
+| 홈(방별 빈 시간) | 방 화면(날짜, 시작 시각) | 예약 완료와 노쇼 안내 |
+|---|---|---|
+| <img alt="홈" src="images/screen-home.png" /> | <img alt="방 화면" src="images/screen-room.png" /> | <img alt="예약 완료" src="images/screen-booked.png" /> |
 
 ## ✨ 주요 기능
 
@@ -87,7 +96,7 @@ node e2e/run-all.mjs                         # BASE=http://localhost:5174처럼 
 
 - Git Flow: `main`(릴리즈), `develop`(통합), `feature/*`, `fix/*`, `release/*`, `hotfix/*`. 규칙은 `CLAUDE.md` 12장입니다.
 - 커밋은 Conventional Commits, 버전은 SemVer 태그(`v0.1.0`)입니다.
-- 저장소: https://github.com/happyzerojun/M-SPACE (기본 브랜치 `develop`, 릴리즈는 `main`의 태그)
+- 저장소: https://gitlab.com/nayoungjun0327/M-SPACE (기본 브랜치 `develop`, 릴리즈는 `main`의 태그)
 
 ## 📋 문서
 
