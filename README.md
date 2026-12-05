@@ -2,6 +2,16 @@
 
 # M-SPACE 예약 시스템
 
+[![CI](https://github.com/happyzerojun/M-SPACE/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/happyzerojun/M-SPACE/actions/workflows/ci.yml)
+![Java 21](https://img.shields.io/badge/Java_21-007396?logo=openjdk&logoColor=white)
+![Spring Boot 4.1](https://img.shields.io/badge/Spring_Boot_4.1-6DB33F?logo=springboot&logoColor=white)
+![Spring Security 7](https://img.shields.io/badge/Spring_Security_7-6DB33F?logo=springsecurity&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?logo=flyway&logoColor=white)
+![PostgreSQL 17](https://img.shields.io/badge/PostgreSQL_17-4169E1?logo=postgresql&logoColor=white)
+![React 19](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
+![Vite 8](https://img.shields.io/badge/Vite_8-646CFF?logo=vite&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?logo=docker&logoColor=white)
+
 IT융합대학 M-SPACE실(스터디룸)의 실시간 이용 현황 조회·온라인 예약과 학과실의 키 대여·반납 기록을 전산화하는 서비스예요.
 
 - 요구사항: [`요구사항.md`](요구사항.md)
