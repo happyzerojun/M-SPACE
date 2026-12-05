@@ -1,3 +1,5 @@
+<p align="center"><img width="160" height="160" alt="M-SPACE 열쇠 캐릭터" src="images/m-space-logo.png" /></p>
+
 # M-SPACE 예약 시스템
 
 IT융합대학 M-SPACE실(스터디룸)의 실시간 이용 현황 조회·온라인 예약과 학과실의 키 대여·반납 기록을 전산화하는 서비스예요.
@@ -6,6 +8,14 @@ IT융합대학 M-SPACE실(스터디룸)의 실시간 이용 현황 조회·온�
 - 설계: [`docs/ERD.md`](docs/ERD.md) · [`docs/예약-상태-설계.md`](docs/예약-상태-설계.md) · [`docs/API명세서.md`](docs/API명세서.md)
 - 운영: [`docs/배포-가이드.md`](docs/배포-가이드.md) (서버 담당) · [`docs/운영-매뉴얼.md`](docs/운영-매뉴얼.md) (학과실 조교)
 - 개발 규칙: [`CLAUDE.md`](CLAUDE.md)
+
+## 화면
+
+설문용 데모를 로컬에서 띄워 캡처했습니다(가짜 데이터).
+
+| 홈(방별 빈 시간) | 방 화면(날짜, 시작 시각) | 예약 완료와 노쇼 안내 |
+|---|---|---|
+| <img alt="홈" src="images/screen-home.png" /> | <img alt="방 화면" src="images/screen-room.png" /> | <img alt="예약 완료" src="images/screen-booked.png" /> |
 
 ## 기술 스택
 
