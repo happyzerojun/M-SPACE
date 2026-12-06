@@ -27,9 +27,9 @@ IT융합대학 M-SPACE실(스터디룸)의 실시간 이용 현황 조회·온�
 |---|---|---|
 | <img alt="홈" src="images/screen-home.png" /> | <img alt="방 화면" src="images/screen-room.png" /> | <img alt="예약 완료" src="images/screen-booked.png" /> |
 
-**▶ 내레이션 시연 영상 (77초, 목소리·배경음 포함)** 현황판 → 학번 로그인 → 내일 예약 → 관리자 화면에서 학생증 확인 후 키 지급 → 이용 중 (가짜 학번·가짜 데이터)
+**▶ 내레이션 시연 영상 (73초, 목소리·배경음 포함)** 현황판 → 학번 로그인 → 내일 예약 → 관리자 화면에서 학생증 확인 후 키 지급 → 이용 중 (가짜 학번·가짜 데이터)
 
-https://github.com/user-attachments/assets/8941ec2c-86d2-4273-a856-e563fa7ace5b
+https://github.com/user-attachments/assets/22f0f482-815e-49e3-b211-cf58f6c63fce
 
 <sub>재생이 안 되면 [영상 파일](docs/demo/narrated.mp4)을 열어 주세요.</sub>
 
