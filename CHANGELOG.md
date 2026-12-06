@@ -9,6 +9,9 @@
 
 ## [Unreleased]
 
+### Changed
+- README 상단에 CI 배지와 기술 스택 배지 추가
+
 ## [0.4.0] - 2026-10-21
 
 ### Added
