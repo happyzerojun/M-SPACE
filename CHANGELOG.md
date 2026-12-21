@@ -12,6 +12,9 @@
 ### Changed
 - README 상단에 CI 배지와 기술 스택 배지 추가
 
+### Security
+- 프론트엔드 취약 의존성 패치 버전으로 올림: vite 8.4.4, react-router 8.5.5, follow-redirects 1.16.3 (Dependabot 알림 4건)
+
 ## [0.4.0] - 2026-10-21
 
 ### Added
